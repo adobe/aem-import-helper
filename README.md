@@ -11,6 +11,8 @@ A helpful companion for importing your site to AEM.
 
 ## Install
 
+Requires Node.js `>=22.15.0 <27.0.0` and npm `>=10.0.0 <12.0.0`. Tested on Node.js 22, 24, and 26 LTS.
+
 Preferably as a dev dependency, but it can be used globally as well:
 
 ```
