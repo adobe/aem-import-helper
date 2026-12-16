@@ -1,3 +1,10 @@
+# [1.7.0](https://github.com/adobe/aem-import-helper/compare/v1.6.4...v1.7.0) (2026-12-16)
+
+
+### Features
+
+* support Node.js 26 LTS ([#101](https://github.com/adobe/aem-import-helper/issues/101)) ([53da6cf](https://github.com/adobe/aem-import-helper/commit/53da6cf153c63675a425181cfbfc8fea4d6e1b7b))
+
 ## [1.6.4](https://github.com/adobe/aem-import-helper/compare/v1.6.3...v1.6.4) (2026-11-24)
 
 
